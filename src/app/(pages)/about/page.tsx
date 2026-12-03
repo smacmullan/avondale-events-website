@@ -16,13 +16,13 @@ export default function About() {
             The Avondale Events project was started in 2024. It is currently used by the <a
               href="https://www.avondaleneighbors.org/membership"
               className="text-blue-700 underline decoration-blue-300 underline-offset-4 hover:text-blue-900 hover:decoration-blue-700 transition-colors"
-            >Avondale Neighborhood Association's weekly newsletter</a> and the <a
+            >Avondale Neighborhood Association&apos;s weekly newsletter</a> and the <a
               href="https://avondalesba.org/events"
               className="text-blue-700 underline decoration-blue-300 underline-offset-4 hover:text-blue-900 hover:decoration-blue-700 transition-colors"
-            >Avondale Small Business Association's event calendar</a>. There are early talks about integrating the event data into <a
+            >Avondale Small Business Association&apos;s event calendar</a>. There are early talks about integrating the event data into <a
               href="https://avondale.chicago.com/calendar"
               className="text-blue-700 underline decoration-blue-300 underline-offset-4 hover:text-blue-900 hover:decoration-blue-700 transition-colors"
-            >avondale.chicago.com's event calendar</a>. In a typical week, the project shares dozens of events and reaches several thousand Avondale residents.
+            >avondale.chicago.com&apos;s event calendar</a>. In a typical week, the project shares dozens of events and reaches several thousand Avondale residents.
           </p>
         </section>
 
@@ -32,7 +32,7 @@ export default function About() {
           </h2>
 
           <p>
-            If you'd like to host your own version of this event indexer or create one for your community, the indexer's
+            If you&apos;d like to host your own version of this event indexer or create one for your community, the indexer&apos;s
             source code is publicly available <a
               href="https://github.com/smacmullan/avondale-event-indexer"
               className="text-blue-700 underline decoration-blue-300 underline-offset-4 hover:text-blue-900 hover:decoration-blue-700 transition-colors"
@@ -46,7 +46,7 @@ export default function About() {
           </p>
 
           <p>
-            If you would like to use Avondale Events' data without setting up your own indexer, this site's event data is
+            If you would like to use Avondale Events&apos; data without setting up your own indexer, this site&apos;s event data is
             publicly available at <a
               href="https://events.avondalechicago.org/events.json"
               className="text-blue-700 underline decoration-blue-300 underline-offset-4 hover:text-blue-900 hover:decoration-blue-700 transition-colors break-all"
