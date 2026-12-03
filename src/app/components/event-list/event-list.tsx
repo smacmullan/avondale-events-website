@@ -51,7 +51,7 @@ function EventDisplay({ event }: { event: Event }) {
       <div className="w-2/3 min-w-0 max-w-full">
         <p>{event.name}</p>
         <div className="flex items-center text-xs mt-1 text-gray-600">
-          <p className="break-words whitespace-normal break-all whitespace-normal max-w-full">
+          <p className="break-words whitespace-normal max-w-full">
             {event.organizer?.name ? event.organizer.name : ""}
           </p>
           {event.url && (

@@ -20,7 +20,7 @@ export default function Sidebar({
                 <ul className="text-center text-black leading-relaxed text-xl flex flex-col gap-y-8">
 
                     <li>
-                        <Link href="/">
+                        <Link href="/" onClick={toggle}>
                             <p>Events</p>
                         </Link>
                     </li>
@@ -37,6 +37,11 @@ export default function Sidebar({
                     <li>
                         <Link href="https://www.instagram.com/avondale_events/?hl=en">
                             <p>Follow on Instagram</p>
+                        </Link>
+                    </li>
+                    <li>
+                        <Link href="/about" onClick={toggle}>
+                            <p>About</p>
                         </Link>
                     </li>
                     <li>
